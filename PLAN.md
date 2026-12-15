@@ -1,4 +1,4 @@
-# حاضر · Hadir: order-ahead, curbside pickup, loyalty and a phone pager for cafés in Saudi Arabia
+# Hadir (حاضر): order-ahead, curbside pickup, loyalty and a phone pager for cafés in Saudi Arabia
 
 Single-file plan. Everything is here: the business, the product, the system, the database, the design, the open-source research and the 12-month roadmap.
 

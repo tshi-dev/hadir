@@ -1,4 +1,4 @@
-# حاضر · Hadir
+# Hadir (حاضر)
 
 **Order-ahead that starts when you are about to arrive. Curbside without a phone call. Points that live in your wallet. The pager is your lock screen.**
 
