@@ -34,6 +34,8 @@ Single-file plan. Everything is here: the business, the product, the system, the
 
 ## 2. The idea on one page
 
+<img src="docs/img/timeline.svg" alt="Today vs Hadir: when the order reaches the bar">
+
 **The three things you listed**, loyalty points, order-ahead with pickup/curbside, and a phone pager, are the *minimum* every café app in KSA already has. They are table stakes, not the product.
 
 **What is broken today** (and what we fix):
@@ -150,6 +152,8 @@ Why this and not pure percentage: café owners in KSA have been burned by aggreg
 
 ### Three surfaces
 
+<table><tr><td width="50%" valign="top"><img src="docs/img/customer-status.svg" alt="Customer status screen" width="360"></td><td width="50%" valign="top"><img src="docs/img/staff-queue.svg" alt="Staff tablet"></td></tr></table>
+
 | Surface | Who | Where | Why that form |
 |---|---|---|---|
 | **Customer web** (`order.hadir.sa/<café>`) | Anyone with a phone | Mobile web, PWA-installable | Zero install; reached by QR on the table, window, parking spot, receipt |
@@ -160,6 +164,8 @@ Why this and not pure percentage: café owners in KSA have been burned by aggreg
 The customer web and app share one codebase for screens (React), so a feature ships to both.
 
 ### The order lifecycle (the spine of everything)
+
+<img src="docs/img/lifecycle.svg" alt="Order lifecycle">
 
 ```
 draft → paid → scheduled → fired → preparing → ready → handed | no_show | cancelled | refunded
@@ -237,6 +243,8 @@ Every transition is a row in `order_events`. The UI is a projection of that log.
 ## 6. System
 
 ### Shape
+
+<img src="docs/img/architecture.svg" alt="System shape">
 
 ```
                  ┌────────────────────────────────────────────┐
@@ -359,6 +367,8 @@ Rules that shape the schema:
 5. **RLS on everything with `brand_id`.**
 
 ### Entity map
+
+<img src="docs/img/erd.svg" alt="Data model">
 
 ```
 brand ─┬─ store ─┬─ pickup_spot
@@ -935,9 +945,17 @@ Button (primary, secondary, danger), text field, OTP field (6 boxes), stepper (q
 
 ### Physical design (yes, this is part of the product)
 
+<table><tr><td width="50%" valign="top"><img src="docs/img/bay-sign.svg" alt="Curbside bay sign" width="300"></td><td width="50%" valign="top"><img src="docs/img/wallet-pass.svg" alt="Wallet pass" width="320"></td></tr></table>
+
 - **Curbside spot sign:** A4, weatherproof, the spot number at 300pt, the QR at 8cm, one line: "امسح وأنت بسيارتك". Same type family, same green. The sign is the most-seen piece of UI we have.
 - **Window / till QR card:** the café's name, the QR, "اطلب قبل ما توصل". Nothing else.
 - **Wallet pass:** café logo, balance as the big number, tier as a word, the loyalty QR. Strip image = the café's one brand colour, flat.
+
+### Logo
+
+<img src="docs/img/logo.svg" alt="Hadir logo" width="360">
+
+The mark is three strokes: a square (the bay), a line (the approach), a dot (the arrival). It is drawn in the accent green on paper and in the light green on dark, never in a gradient, never with a drop shadow. Files: `docs/img/mark.svg`, `docs/img/logo.svg`, `docs/img/logo-dark.svg`. Minimum size for the mark alone is 16 px; the lockup needs 120 px of width.
 
 ### Accessibility (non-negotiable)
 

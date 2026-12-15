@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" font-family="'IBM Plex Sans Arabic','IBM Plex Sans','Segoe UI',Arial,sans-serif" style="font-variant-numeric:tabular-nums">
+<defs><marker id="ar" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#141414"/></marker><marker id="arl" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#F2F0EB"/></marker></defs>
+<rect width="1200" height="400" fill="#F7F5F0"/>
+<rect x="80" y="72" width="64" height="64" rx="0" fill="none" stroke="#1F5F4A" stroke-width="5.76"/>
+<line x1="94.08" y1="111.68" x2="119.68" y2="111.68" stroke="#1F5F4A" stroke-width="5.76"/>
+<circle cx="122.24000000000001" cy="111.68" r="7.04" fill="#1F5F4A"/>
+<text x="170" y="128" font-size="72" font-weight="700" fill="#141414" text-anchor="start" opacity="1">Hadir</text>
+<text x="390" y="128" font-size="40" font-weight="500" fill="#1F5F4A" text-anchor="end" direction="rtl" opacity="1">حاضر</text>
+<text x="80" y="230" font-size="22" font-weight="400" fill="#141414" text-anchor="start" opacity="1">Order-ahead that starts when you are about to arrive.</text>
+<text x="80" y="262" font-size="22" font-weight="400" fill="#6B6B6B" text-anchor="start" opacity="1">Curbside without a phone call. The pager is your lock screen.</text>
+<text x="80" y="330" font-size="15" font-weight="400" fill="#9A968E" text-anchor="start" opacity="1">For cafés in Saudi Arabia. Sits beside Foodics.</text>
+<line x1="720" y1="190" x2="1120" y2="190" stroke="#D9D5CC" stroke-width="2"/>
+<circle cx="720" cy="190" r="5" fill="#141414"/>
+<circle cx="970.0" cy="190" r="5" fill="#141414"/>
+<circle cx="1070.0" cy="190" r="5" fill="#1F5F4A"/>
+<circle cx="1080" cy="190" r="5" fill="#1F5F4A"/>
+<rect x="970.0" y="176" width="100" height="28" fill="#B8741A" opacity="0.9"/>
+<text x="720" y="234" font-size="13" font-weight="400" fill="#6B6B6B" text-anchor="start" opacity="1">8:02 paid</text>
+<text x="970.0" y="162" font-size="13" font-weight="500" fill="#141414" text-anchor="start" opacity="1">fired 8:14</text>
+<text x="1070.0" y="234" font-size="13" font-weight="500" fill="#1F5F4A" text-anchor="start" opacity="1">ready 8:19</text>
+<text x="1094" y="195" font-size="13" font-weight="500" fill="#1F5F4A" text-anchor="start" opacity="1">you arrive 8:20</text>
+<text x="720" y="280" font-size="15" font-weight="400" fill="#141414" text-anchor="start" opacity="1">The order is held 30 seconds, not 13 minutes.</text>
+</svg>

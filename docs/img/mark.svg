@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" font-family="'IBM Plex Sans Arabic','IBM Plex Sans','Segoe UI',Arial,sans-serif" style="font-variant-numeric:tabular-nums">
+<defs><marker id="ar" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#141414"/></marker><marker id="arl" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#F2F0EB"/></marker></defs>
+<rect width="256" height="256" fill="#F7F5F0"/>
+<rect x="28" y="28" width="200" height="200" rx="0" fill="none" stroke="#1F5F4A" stroke-width="18.0"/>
+<line x1="72.0" y1="152.0" x2="152.0" y2="152.0" stroke="#1F5F4A" stroke-width="18.0"/>
+<circle cx="160.0" cy="152.0" r="22.0" fill="#1F5F4A"/>
+</svg>

@@ -1,4 +1,4 @@
-# Hadir (حاضر)
+<p align="center"><img src="docs/img/cover.svg" alt="Hadir: order-ahead that starts when you are about to arrive"></p>
 
 **Order-ahead that starts when you are about to arrive. Curbside without a phone call. Points that live in your wallet. The pager is your lock screen.**
 
@@ -14,6 +14,8 @@ Every café app in Saudi Arabia already has order-ahead, loyalty points and noti
 
 Starbucks KSA, Barn's, Kyan, Drinkit and Foodics Online all ship order-ahead. None of them times the order to the customer's arrival and the bar's current load. That is the one thing this plan builds that nobody sells.
 
+<img src="docs/img/timeline.svg" alt="Today the order fires at payment and is held 13 minutes. Hadir fires it at arrival minus prep time and holds it 30 seconds.">
+
 ## The idea
 
 | Piece | What it does |
@@ -24,6 +26,21 @@ Starbucks KSA, Barn's, Kyan, Drinkit and Foodics Online all ship order-ahead. No
 | **Lock-screen pager** | iOS Live Activities and Dynamic Island, Android 16 Live Updates, WhatsApp as the always-on fallback. Two-way: "running 5 minutes late", "hold my order". |
 | **Built for KSA** | Pause or shift around prayer times per store, Ramadan mode, Arabic as the source language of the UI, no email anywhere. |
 | **Sits beside Foodics** | The café keeps its POS. We sync the menu, push orders in, read status back. Foodics issues the ZATCA invoice. We are never in the money path. |
+
+## What it looks like
+
+<table><tr><td width="50%" valign="top"><img src="docs/img/customer-status.svg" alt="Customer status screen: order code, state word, countdown, bay number, I have arrived button" width="360"></td><td width="50%" valign="top"><img src="docs/img/wallet-pass.svg" alt="Wallet pass: balance, tier, nearest store, reward, scannable code" width="320"></td></tr></table>
+<table><tr><td width="50%" valign="top"><img src="docs/img/bay-sign.svg" alt="Curbside bay sign: the bay number, a QR code, scan from your car" width="300"></td><td width="50%" valign="top"><img src="docs/img/staff-queue.svg" alt="Staff tablet: the queue on the right, the bay board on the left"></td></tr></table>
+
+The design direction is a departure board, not a dashboard: big numbers, typographic status, hard edges, one green. The bay sign is the most-seen piece of UI the product has.
+
+## How it works
+
+<img src="docs/img/lifecycle.svg" alt="Order lifecycle: draft, paid, scheduled, fired, preparing, ready, handed, with cancelled, refunded and no_show branches">
+
+<img src="docs/img/architecture.svg" alt="System shape: four clients, one API service, Postgres and pg-boss, five integrations">
+
+<img src="docs/img/erd.svg" alt="Data model: tenancy, menu, global customers, orders as an event log, loyalty as a ledger">
 
 ## What is in the plan
 
@@ -57,9 +74,11 @@ If holding time and customer wait both drop without hurting walk-ins, the plan s
 4. TypeScript everywhere, Postgres only. No Redis, no microservices until a measured bottleneck says so.
 5. Arabic is the source language of the UI. English is the translation.
 
-## On the name
+## On the name and the mark
 
-حاضر is what a Saudi says for "I'm here" and for "at your service, done". Those are the two moments this product owns. It is a working name: trademark (SAIP) and `.sa` availability have not been checked.
+<img src="docs/img/logo.svg" alt="Hadir logo: a square for the bay, a line for the approach, a dot for the arrival" width="360">
+
+The mark is the bay (a square), the approach (a line) and the moment of arrival (a dot). حاضر is what a Saudi says for "I'm here" and for "at your service, done". Those are the two moments this product owns. It is a working name: trademark (SAIP) and `.sa` availability have not been checked.
 
 ## Status and contact
 

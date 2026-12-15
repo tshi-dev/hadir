@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" font-family="'IBM Plex Sans Arabic','IBM Plex Sans','Segoe UI',Arial,sans-serif" style="font-variant-numeric:tabular-nums">
+<defs><marker id="ar" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#141414"/></marker><marker id="arl" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#F2F0EB"/></marker></defs>
+<rect width="1200" height="800" fill="#121212"/>
+<rect x="0" y="0" width="1200" height="800" rx="0" fill="#121212" stroke="none" stroke-width="1.5"/>
+<line x1="0" y1="64" x2="1200" y2="64" stroke="#2A2A2A" stroke-width="1"/>
+<text x="1160" y="40" font-size="18" font-weight="600" fill="#F2F0EB" text-anchor="start" direction="rtl" opacity="1">فرع العليا</text>
+<text x="600.0" y="42" font-size="22" font-weight="600" fill="#F2F0EB" text-anchor="middle" opacity="1">08:16</text>
+<rect x="40" y="20" width="24" height="24" rx="0" fill="none" stroke="#4FB38A" stroke-width="2.16"/>
+<line x1="45.28" y1="34.879999999999995" x2="54.879999999999995" y2="34.879999999999995" stroke="#4FB38A" stroke-width="2.16"/>
+<circle cx="55.84" cy="34.879999999999995" r="2.64" fill="#4FB38A"/>
+<circle cx="84" cy="34" r="6" fill="#4FB38A"/>
+<text x="100" y="40" font-size="15" font-weight="400" fill="#F2F0EB" text-anchor="end" direction="rtl" opacity="1">الطلبات المسبقة: تعمل</text>
+<text x="1160" y="100" font-size="14" font-weight="400" fill="#9A968E" text-anchor="start" direction="rtl" opacity="1">الطابور</text>
+<rect x="640" y="112" width="520" height="120" rx="0" fill="#1A1A1A" stroke="#2A2A2A" stroke-width="1.5"/>
+<rect x="1154" y="112" width="6" height="120" rx="0" fill="#4FB38A" stroke="none" stroke-width="1.5"/>
+<text x="1136" y="164" font-size="40" font-weight="700" fill="#F2F0EB" text-anchor="end" opacity="1">A45</text>
+<text x="1136" y="196" font-size="15" font-weight="400" fill="#9A968E" text-anchor="start" direction="rtl" opacity="1">سارة، لاتيه ×٢، كرواسون</text>
+<text x="1136" y="220" font-size="13" font-weight="400" fill="#9A968E" text-anchor="start" direction="rtl" opacity="1">الموقف 4</text>
+<text x="664" y="164" font-size="22" font-weight="500" fill="#4FB38A" text-anchor="end" direction="rtl" opacity="1">بانتظارك</text>
+<text x="664" y="204" font-size="28" font-weight="600" fill="#F2F0EB" text-anchor="start" opacity="1">0:20</text>
+<rect x="640" y="248" width="520" height="120" rx="0" fill="#1A1A1A" stroke="#2A2A2A" stroke-width="1.5"/>
+<rect x="1154" y="248" width="6" height="120" rx="0" fill="#B8741A" stroke="none" stroke-width="1.5"/>
+<text x="1136" y="300" font-size="40" font-weight="700" fill="#F2F0EB" text-anchor="end" opacity="1">A47</text>
+<text x="1136" y="332" font-size="15" font-weight="400" fill="#9A968E" text-anchor="start" direction="rtl" opacity="1">خالد، فلات وايت</text>
+<text x="1136" y="356" font-size="13" font-weight="400" fill="#9A968E" text-anchor="start" direction="rtl" opacity="1">الموقف 2</text>
+<text x="664" y="300" font-size="22" font-weight="500" fill="#B8741A" text-anchor="end" direction="rtl" opacity="1">قيد التحضير</text>
+<text x="664" y="340" font-size="28" font-weight="600" fill="#F2F0EB" text-anchor="start" opacity="1">2:40</text>
+<rect x="640" y="384" width="520" height="120" rx="0" fill="#1A1A1A" stroke="#2A2A2A" stroke-width="1.5"/>
+<rect x="1154" y="384" width="6" height="120" rx="0" fill="#B42318" stroke="none" stroke-width="1.5"/>
+<text x="1136" y="436" font-size="40" font-weight="700" fill="#F2F0EB" text-anchor="end" opacity="1">A44</text>
+<text x="1136" y="468" font-size="15" font-weight="400" fill="#9A968E" text-anchor="start" direction="rtl" opacity="1">نورة، أمريكانو مثلج</text>
+<text x="1136" y="492" font-size="13" font-weight="400" fill="#9A968E" text-anchor="start" direction="rtl" opacity="1">الكاونتر</text>
+<text x="664" y="436" font-size="22" font-weight="500" fill="#B42318" text-anchor="end" direction="rtl" opacity="1">بانتظارك</text>
+<text x="664" y="476" font-size="28" font-weight="600" fill="#B42318" text-anchor="start" opacity="1">6:10</text>
+<rect x="640" y="520" width="520" height="120" rx="0" fill="#1A1A1A" stroke="#2A2A2A" stroke-width="1.5"/>
+<rect x="1154" y="520" width="6" height="120" rx="0" fill="#6B6B6B" stroke="none" stroke-width="1.5"/>
+<text x="1136" y="572" font-size="40" font-weight="700" fill="#F2F0EB" text-anchor="end" opacity="1">A48</text>
+<text x="1136" y="604" font-size="15" font-weight="400" fill="#9A968E" text-anchor="start" direction="rtl" opacity="1">فهد، كابتشينو، سبانش لاتيه</text>
+<text x="1136" y="628" font-size="13" font-weight="400" fill="#9A968E" text-anchor="start" direction="rtl" opacity="1">الموقف 5</text>
+<text x="664" y="572" font-size="22" font-weight="500" fill="#6B6B6B" text-anchor="end" direction="rtl" opacity="1">يبدأ 8:19</text>
+<text x="600" y="100" font-size="14" font-weight="400" fill="#9A968E" text-anchor="start" direction="rtl" opacity="1">المواقف</text>
+<rect x="40" y="112" width="170" height="170" rx="0" fill="#1A1A1A" stroke="#2A2A2A" stroke-width="1"/>
+<text x="56" y="164" font-size="44" font-weight="700" fill="#F2F0EB" text-anchor="start" opacity="1">1</text>
+<rect x="230" y="112" width="170" height="170" rx="0" fill="#1A1A1A" stroke="#B8741A" stroke-width="2"/>
+<text x="246" y="164" font-size="44" font-weight="700" fill="#F2F0EB" text-anchor="start" opacity="1">2</text>
+<text x="384" y="230" font-size="26" font-weight="700" fill="#F2F0EB" text-anchor="end" opacity="1">A47</text>
+<text x="384" y="258" font-size="13" font-weight="400" fill="#F2F0EB" text-anchor="start" direction="rtl" opacity="1">خالد، في الطريق</text>
+<rect x="420" y="112" width="170" height="170" rx="0" fill="#1A1A1A" stroke="#2A2A2A" stroke-width="1"/>
+<text x="436" y="164" font-size="44" font-weight="700" fill="#F2F0EB" text-anchor="start" opacity="1">3</text>
+<rect x="40" y="302" width="170" height="170" rx="0" fill="#4FB38A" stroke="#4FB38A" stroke-width="2"/>
+<text x="56" y="354" font-size="44" font-weight="700" fill="#121212" text-anchor="start" opacity="1">4</text>
+<text x="194" y="420" font-size="26" font-weight="700" fill="#121212" text-anchor="end" opacity="1">A45</text>
+<text x="194" y="448" font-size="13" font-weight="400" fill="#121212" text-anchor="start" direction="rtl" opacity="1">سارة، وصلت 0:20</text>
+<rect x="230" y="302" width="170" height="170" rx="0" fill="#1A1A1A" stroke="#6B6B6B" stroke-width="2"/>
+<text x="246" y="354" font-size="44" font-weight="700" fill="#F2F0EB" text-anchor="start" opacity="1">5</text>
+<text x="384" y="420" font-size="26" font-weight="700" fill="#F2F0EB" text-anchor="end" opacity="1">A48</text>
+<text x="384" y="448" font-size="13" font-weight="400" fill="#F2F0EB" text-anchor="start" direction="rtl" opacity="1">فهد، محجوز 8:19</text>
+<rect x="420" y="302" width="170" height="170" rx="0" fill="#1A1A1A" stroke="#2A2A2A" stroke-width="1"/>
+<text x="436" y="354" font-size="44" font-weight="700" fill="#F2F0EB" text-anchor="start" opacity="1">6</text>
+<rect x="40" y="520" width="265" height="56" rx="4" fill="#4FB38A" stroke="none" stroke-width="0"/>
+<text x="172" y="555" font-size="20" font-weight="500" fill="#121212" text-anchor="middle" direction="rtl" opacity="1">سُلّم</text>
+<rect x="325" y="520" width="265" height="56" rx="4" fill="none" stroke="#F2F0EB" stroke-width="1.5"/>
+<text x="457" y="555" font-size="20" font-weight="500" fill="#F2F0EB" text-anchor="middle" direction="rtl" opacity="1">ابدأ الآن</text>
+<text x="600" y="640" font-size="13" font-weight="400" fill="#9A968E" text-anchor="start" direction="rtl" opacity="1">كل ضغطة "ابدأ الآن" أو "تأخير" تُسجَّل وتُحسّن تقدير وقت التحضير</text>
+</svg>

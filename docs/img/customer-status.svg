@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 860" width="420" height="860" font-family="'IBM Plex Sans Arabic','IBM Plex Sans','Segoe UI',Arial,sans-serif" style="font-variant-numeric:tabular-nums">
+<defs><marker id="ar" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#141414"/></marker><marker id="arl" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#F2F0EB"/></marker></defs>
+<rect width="420" height="860" fill="none"/>
+<rect x="0" y="0" width="420" height="860" rx="44" fill="#141414" stroke="none" stroke-width="0"/>
+<rect x="10" y="10" width="400" height="840" rx="36" fill="#F7F5F0" stroke="none" stroke-width="0"/>
+<text x="384" y="92" font-size="14" font-weight="400" fill="#6B6B6B" text-anchor="start" direction="rtl" opacity="1">المقهى، فرع العليا</text>
+<text x="36" y="92" font-size="14" font-weight="500" fill="#6B6B6B" text-anchor="start" opacity="1">08:16</text>
+<text x="384" y="190" font-size="84" font-weight="700" fill="#141414" text-anchor="end" opacity="1">A47</text>
+<text x="384" y="262" font-size="40" font-weight="500" fill="#B8741A" text-anchor="start" direction="rtl" opacity="1">قيد التحضير</text>
+<line x1="36" y1="300" x2="384" y2="300" stroke="#D9D5CC" stroke-width="1"/>
+<text x="384" y="340" font-size="14" font-weight="400" fill="#6B6B6B" text-anchor="start" direction="rtl" opacity="1">بانتظارك خلال</text>
+<text x="384" y="440" font-size="104" font-weight="700" fill="#141414" text-anchor="end" opacity="1">4:10</text>
+<text x="384" y="486" font-size="15" font-weight="400" fill="#141414" text-anchor="start" direction="rtl" opacity="1">بدأنا تحضيره ٨:١٤ ليكون حارًا عند وصولك ٨:٢٠</text>
+<line x1="36" y1="520" x2="384" y2="520" stroke="#D9D5CC" stroke-width="1"/>
+<text x="384" y="556" font-size="14" font-weight="400" fill="#6B6B6B" text-anchor="start" direction="rtl" opacity="1">الموقف</text>
+<text x="384" y="626" font-size="72" font-weight="700" fill="#141414" text-anchor="end" opacity="1">4</text>
+<text x="36" y="626" font-size="15" font-weight="400" fill="#6B6B6B" text-anchor="end" direction="rtl" opacity="1">كامري بيضاء، ٤٧…</text>
+<rect x="36" y="672" width="348" height="56" rx="4" fill="#1F5F4A" stroke="none" stroke-width="0"/>
+<text x="210.0" y="708" font-size="20" font-weight="500" fill="#FFFFFF" text-anchor="middle" direction="rtl" opacity="1">وصلت</text>
+<rect x="36" y="744" width="348" height="52" rx="4" fill="none" stroke="#141414" stroke-width="1.5"/>
+<text x="210.0" y="777" font-size="17" font-weight="500" fill="#141414" text-anchor="middle" direction="rtl" opacity="1">متأخر ٥ دقائق</text>
+<text x="384" y="832" font-size="13" font-weight="400" fill="#6B6B6B" text-anchor="start" direction="rtl" opacity="1">١٢٠ نقطة، مكافأة قهوة متاحة</text>
+</svg>
